@@ -1,24 +1,24 @@
 # SatData Solutions
 
-**Por [Kamil Slodki](https://www.linkedin.com/in/kamilslodki/)** · Valencia, España · Remote-first
+**Por [Kamil Slodki](https://www.linkedin.com/in/kamil-adrian-slodki/)** · Valencia, España · Remote-first
 
-**AI Systems Engineer · Production LLM + B2B Delivery Engineering. Sistemas AI / Data / Automation diseñados y operados en producción real para clientes B2B con disciplina institucional: 12 protocolos de ingeniería propios + 5 capas documentales replicadas cross-proyecto (arc42 + C4 + ADR + runbooks + postmortems) + engineering-playbook propio con 45+ archivos doctrinales vivos evolucionados desde incidentes reales. 20 sistemas construidos o ampliados para clientes B2B (8 en producción) y 14 casos públicos documentados cubriendo SaaS B2B compliance fiscal en producción AEAT, agentes LLM con guardrails, pipelines NLP con explicabilidad como invariante, sistemas cuantitativos multi-modelo, voice AI conversacional con SIP BYOC, plataformas dual-channel con LLM multimodal, autoevaluación regulada con structured outputs y trade compliance multi-tenant con 4 motores AI distintos.**
+**Forward Deployed AI Engineer · AI Solutions. Diseño y despliego sistemas de negocio con IA que conectan datos dispersos, automatizan la operativa y convierten la información en decisiones.** Trabajo al lado del cliente: entiendo el proceso real, lo traduzco a arquitectura, integraciones y agentes, y lo llevo a producción midiendo si funciona. Antes de construir software trabajé ocho años en operaciones industriales, logística y control de calidad. 21 sistemas construidos o ampliados para clientes B2B (8 en producción) y 14 casos públicos documentados, con un sistema propio de ingeniería (12 protocolos, documentación arc42 + C4 + ADR y un playbook evolucionado desde incidentes reales).
 
-[![Role](https://img.shields.io/badge/role-AI%20Systems%20Engineer%20%C2%B7%20Production%20LLM-blueviolet.svg)](#contacto)
+[![Role](https://img.shields.io/badge/role-Forward%20Deployed%20AI%20Engineer%20%C2%B7%20AI%20Solutions-blueviolet.svg)](#contacto)
 [![Track](https://img.shields.io/badge/tracks-A%20%C2%B7%20founding%2Fstaff%20AI%20%E2%80%A2%20B%20%C2%B7%20B2B%20fractional%20CTO-blue.svg)](#tracks-target)
-[![Client systems](https://img.shields.io/badge/sistemas%20cliente-20%20%C2%B7%208%20en%20producci%C3%B3n-success.svg)](#trabajo-para-clientes)
+[![Client systems](https://img.shields.io/badge/sistemas%20cliente-21%20%C2%B7%208%20en%20producci%C3%B3n-success.svg)](#trabajo-para-clientes)
 [![Showcases](https://img.shields.io/badge/showcases-14%20p%C3%BAblicos-success.svg)](#showcases)
 [![Engineering Doctrine](https://img.shields.io/badge/engineering%20doctrine-12%20protocols%20%C2%B7%2045%2B%20files-9cf.svg)](#sistema-operativo-com%C3%BAn)
 [![Documentation](https://img.shields.io/badge/documentation-arc42%20%C2%B7%20C4%20%C2%B7%20ADR%20%C2%B7%20runbooks%20%C2%B7%20postmortems-orange.svg)](#sistema-documental-replicado)
 [![Status](https://img.shields.io/badge/status-disponible%20para%20founding%20%2F%20staff%20AI%20%2F%20fractional%20CTO-brightgreen.svg)](#contacto)
 
-<sub>Última actualización: 2026-10-06</sub>
+<sub>Última actualización: 2026-11-18</sub>
 
 <table>
 <tr>
 <td align="center" width="33%"><sub>SISTEMA OPERATIVO DOCTRINAL</sub><br/><b>12 protocolos · 5 capas documentales</b><br/><sub>replicados cross-proyecto · evolucionados desde incidentes reales</sub></td>
 <td align="center" width="33%"><sub>LLM EN PRODUCCIÓN REAL</sub><br/><b>Voice agents · text extraction · structured outputs</b><br/><sub>6 LLM agents iPaaS · 2 motores voice AI · LLM multimodal text+audio · graceful fallback patterns</sub></td>
-<td align="center" width="33%"><sub>EXPERIENCIA EN PROYECTOS B2B</sub><br/><b>20 sistemas para clientes</b><br/><sub>8 en producción · 6 construidos pendientes de producción · 5 entregados · <a href="#trabajo-para-clientes">ver todos</a> · selección de 14 casos públicos documentados</sub></td>
+<td align="center" width="33%"><sub>EXPERIENCIA EN PROYECTOS B2B</sub><br/><b>21 sistemas para clientes</b><br/><sub>8 en producción · 7 construidos pendientes de producción · 5 entregados · <a href="#trabajo-para-clientes">ver todos</a> · selección de 14 casos públicos documentados</sub></td>
 </tr>
 </table>
 
@@ -33,7 +33,7 @@
 - **Si vienes por una posición founding engineer / staff AI** → empieza por [`ipaas-automation-engineer-case-study`](https://github.com/KamilSlodki/ipaas-automation-engineer-case-study) (6 LLM agents en producción con guardrails) o [`lynxaris-showcase`](https://github.com/KamilSlodki/lynxaris-showcase) (producto propio con 4 motores AI distintos · matching ensemble + NLP geopolítico + Prophet + Pareto). Después la sección [Track A](#track-a--ai-systems--production-llm) tiene los 11 showcases del track.
 - **Si buscas consultoría B2B / fractional CTO** → empieza por [`selloqr-showcase`](https://github.com/KamilSlodki/selloqr-showcase) (SaaS B2B propio en producción AEAT real) o [`regulated-document-intake-platform-case-study`](https://github.com/KamilSlodki/regulated-document-intake-platform-case-study) (6 auditorías 9.6/10 + STRIDE + Disaster Recovery probado en drills). La sección [Track B](#track-b--b2b-delivery-engineering) tiene los 10 del track.
 - **Si quieres entender la disciplina cross-proyecto** que conecta los 14 showcases → [Sistema operativo común](#sistema-operativo-común): 12 protocolos de ingeniería + 5 capas documentales + engineering-playbook propio.
-- **Si quieres ver todo el trabajo realizado**, no solo lo publicado → [Trabajo para clientes](#trabajo-para-clientes): los 20 sistemas, con aportación y estado de cada uno.
+- **Si quieres ver todo el trabajo realizado**, no solo lo publicado → [Trabajo para clientes](#trabajo-para-clientes): los 21 sistemas, con aportación y estado de cada uno.
 - **Si vas con prisa** → escribe directamente a `solutions.satdata@gmail.com`.
 
 ---
@@ -47,7 +47,7 @@ Este portfolio agrupa los showcases en dos tracks claramente diferenciados. Un p
 | **Target** | Founding engineer · Staff AI engineer · AI Platform Engineer · Solution Architect AI | Fractional CTO · Consultoría B2B alto-ticket · Retainers AI/Automation |
 | **Compañía tipo** | Startups AI internacionales (YC · Series A-B · AI infra · agentic AI · AI operations) | Clientes B2B sectoriales · PYMEs con producto digital · scale-ups |
 | **Modalidad** | Remote · full-time + equity | Retainer mensual · day-rate · proyectos cerrados |
-| **Vocabulario** | LLM en producción · agents · guardrails · RAG · evals · observability LLM · MLOps | Delivery · SLA · GDPR/LOPDGDD · audit trail · runbooks · ROI operativo |
+| **Vocabulario** | LLM en producción · agents · guardrails · evals · observability LLM · MLOps | Delivery · SLA · GDPR/LOPDGDD · audit trail · runbooks · ROI operativo |
 
 ---
 
@@ -70,8 +70,9 @@ Sistemas donde el componente AI (LLM, NLP, ML) es protagonista de la arquitectur
 | [`acc-narrativa-showcase`](https://github.com/KamilSlodki/acc-narrativa-showcase) | Pipeline rule-based de signals narrativos sobre equity US · clasificador determinista de 18 tipos de evento · 6 gates de validación de evidencia · Risk Layer con Kelly sizing · explicabilidad como invariante (cero LLM en pipeline de decisión). 26 ADRs · 389 tests passing. | FastAPI · Prefect · spaCy · K8s + HPA | Research mode · discovery |
 | [`futuros-showcase`](https://github.com/KamilSlodki/futuros-showcase) | Pipeline cuantitativo end-to-end multi-modelo (LSTM advanced + TCN + XGBoost + PPO con ensemble + meta-agent RL) · walk-forward + embargo + purge · 9 subsistemas de confluence VETO/VOTE · safety gates + kill-switches. 40+ ADRs · 7 SLOs formales. | LSTM · TCN · XGBoost · PPO | Paper trading · research paused |
 | [`art-data-showcase`](https://github.com/KamilSlodki/art-data-showcase) | Pipeline de **AI creative engineering** con representación matemática explícita: imágenes → Series Fourier 2D sparsas top-K con radial ordering → reconstrucción determinista verificable PSNR/SSIM + fórmula matemática `.txt` humanamente legible + 12 estilos visuales composables (epicycles · cyberpunk · vaporwave · particles · spectrum · terminal · combined · nebula · stipple · contours · equation · yeganeh) · representaciones complementarias Canny+Fourier (contornos) y SIREN (Implicit Neural Representation) · OCR-to-animation con pytesseract + pix2tex. Patrón opuesto a black-box AI: **explicabilidad como invariante**. | Python · NumPy · SciPy · OpenCV · Pillow · Typer | Investigación activa |
+| Loopcoach *(repo privado)* | Sistema personal de rendimiento y el único de mis proyectos con un **dispositivo corporal**: la pulsera Polar Loop entra por la API oficial (AccessLink v4) y el registro de comidas, peso y entrenos llega por Telegram en texto, voz o foto. Todo cae en un ledger personal; motores deterministas de nutrición, métricas y objetivos hacen los cálculos, y el LLM solo interpreta y explica. Informes diario y semanal con gráficas. 434 commits · 600+ tests · CI en cada push. | Python · PostgreSQL · Telegram · Polar AccessLink · LLM acotado | Beta personal en uso diario |
 
-→ **Available for founding engineer / staff AI roles** — `solutions.satdata@gmail.com` · [LinkedIn](https://www.linkedin.com/in/kamilslodki/)
+→ **Available for founding engineer / staff AI roles** — `solutions.satdata@gmail.com` · [LinkedIn](https://www.linkedin.com/in/kamil-adrian-slodki/)
 
 ### Track B — B2B Delivery Engineering
 
@@ -90,7 +91,7 @@ Casos donde la entrega completa a cliente B2B real es el centro: delivery cerrad
 | [`inmo-data-case-study`](https://github.com/KamilSlodki/inmo-data-case-study) | Pipeline ETL robusto con anti-bot mitigation comercial multi-señal · multi-worker concurrente con work partitioning · normalización heterogénea · enriquecimiento semántico vía LLM · respectful pacing con scope GDPR-aware. | Inmobiliario (anonimizado) | Delivered · archived |
 | [`seguridad-pc-hardening-showcase`](https://github.com/KamilSlodki/seguridad-pc-hardening-showcase) | Framework metodológico de hardening defensivo de PC Windows en 10 dominios técnicos (baseline · superficie · parching · credenciales · navegador · red & firewall · persistencias · backups · detección · iteraciones) con modelo 3 capas (prevención · detección · recuperación) · 3 reglas bloqueantes (R1 read-first · R2 privacidad · R3 scope locking) · ADRs con plantilla fija + plan rollback obligatorio · bootstrap formal por fases. Disciplina de ingeniería aplicada a hardening con misma rigurosidad que sistemas de producción. | Defensive engineering · framework metodológico | Framework activo |
 
-→ **Available for B2B consulting / fractional CTO engagements** — `solutions.satdata@gmail.com` · [LinkedIn](https://www.linkedin.com/in/kamilslodki/)
+→ **Available for B2B consulting / fractional CTO engagements** — `solutions.satdata@gmail.com` · [LinkedIn](https://www.linkedin.com/in/kamil-adrian-slodki/)
 
 ---
 
@@ -102,11 +103,11 @@ Los 14 repos públicos son una **selección documentada**, no el total. Este es 
 |---|---|
 | En producción | 8 |
 | En producción, en validación de uso real | 1 |
-| Construidos, sin producción (pre-producción, piloto, pausado o en desarrollo) | 6 |
+| Construidos, sin producción (pre-producción, piloto, pausado o en desarrollo) | 7 |
 | Entregados y cerrados | 5 |
-| **Total** | **20** |
+| **Total** | **21** |
 
-Nueve de ellos tienen caso público en la sección [Showcases](#showcases) (la plataforma de datos con dashboard, ETL y agente cuenta como tres sistemas). Los otros once, todavía sin repo público, son estos (clientes anonimizados):
+Nueve de ellos tienen caso público en la sección [Showcases](#showcases) (la plataforma de datos con dashboard, ETL y agente cuenta como tres sistemas). Los otros doce, todavía sin repo público, son estos (clientes anonimizados):
 
 | Sistema | Qué resuelve | Aportación | Estado |
 |---|---|---|---|
@@ -115,7 +116,8 @@ Nueve de ellos tienen caso público en la sección [Showcases](#showcases) (la p
 | Agentes de voz de atención telefónica (desguace) | Las llamadas dejan en el panel la pieza pedida y el teléfono del cliente. | Reparación de 2 agentes de terceros (extracción de 5 a 22 campos, fuera de horario, transferencias) + cambios en el panel · 224 llamadas reales diagnosticadas | En producción |
 | Recepción por voz y chat para clínica | Registra motivo, nombre y teléfono sin hacer diagnóstico. | Construido desde cero · 1 600+ pruebas · 40 guiones | Piloto con datos ficticios |
 | Gestión patrimonial multi-propietario | Conciliación bancaria de rentas, facturas de suministros recibidas por email y avisos con aprobación humana. | Construido · 21 ADR · 675+ tests | Pre-producción · caso en preparación |
-| Validación regulada trimestral (~1 750 expedientes) | Envíos supervisados por Microsoft Graph y clasificación de respuestas con reglas + LLM. | Construido · 12 ADR · 450+ tests | Pre-producción · caso en preparación |
+| Validación regulada trimestral (~1 750 expedientes) | Envíos supervisados por Microsoft Graph y clasificación de respuestas con reglas + LLM, con cuadro de mando de seguimiento. | Construido · 12 ADR · 3 600+ tests | Pre-producción · caso en preparación |
+| Reservas de traslados para clientes de empresa (operador de transporte) | Tarifas por cliente y vehículo, reservas con hotel, forma de cobro por cliente y seguimiento del conductor desde el sistema de flota. | Construido · 981 tests unitarios + 66 e2e | Demo desplegada · en desarrollo |
 | Autoevaluación de inclusión (consorcio europeo) | 30 preguntas, puntuación determinista y plan de mejora redactado por LLM. | Construido · 32 ADR | Desplegado en preview |
 | Pre-cálculo de nómina de conductores | Variables mensuales de nómina para el cierre con RRHH. | Construido (8 pasos) | En desarrollo |
 | Consultoría regulatoria de envases | Propuestas de cumplimiento generadas por código. | Herramientas propias | Activo |
@@ -172,7 +174,7 @@ Cada showcase público lleva su propio `docs/documentation-protocol.md` que enla
 
 ## Sobre SatData Solutions
 
-Builder senior AI / Data / Automation con stack que cubre desde **NLP rule-based + sistemas cuantitativos multi-modelo + agentes LLM en producción con guardrails + voice AI conversacional con SIP BYOC + LLM multimodal text+audio + structured outputs con graceful fallback** hasta **iPaaS comercial completo + SaaS B2B regulatorio multi-tenant + dual-channel ops tracking + autoevaluación regulada con human-in-the-loop**. Operación en producción real con compliance estricto (AEAT · GDPR · LOPDGDD · RD 1007/2023). Disciplina institucional con ADRs versionadas, runbooks operativos, postmortems formales y engineering-playbook propio replicado cross-proyecto.
+Forward Deployed AI Engineer: me siento con quien vive el problema, entiendo el proceso real y lo convierto en un sistema que funciona en producción, con la IA donde aporta y las decisiones con consecuencias en manos de reglas probadas o de una persona. Antes de construir software trabajé ocho años en operaciones industriales, logística y control de calidad en España, Países Bajos, Francia y Reino Unido. Stack: agentes LLM con guardrails y evaluación, integraciones (APIs, webhooks, OAuth, Microsoft Graph, ERP y CRM), backend Python/FastAPI y PostgreSQL, datos y cuadros de mando, voz con SIP y SaaS B2B regulados (AEAT, RGPD, LOPDGDD, RD 1007/2023).
 
 **Idiomas**: español (nativo) · inglés profesional. **Ciudad**: Valencia, España. **Remote-first**.
 
@@ -181,10 +183,11 @@ Builder senior AI / Data / Automation con stack que cubre desde **NLP rule-based
 ## Contacto
 
 - **Email**: `solutions.satdata@gmail.com`
-- **LinkedIn**: [Kamil Slodki](https://www.linkedin.com/in/kamilslodki/)
+- **LinkedIn**: [Kamil Slodki](https://www.linkedin.com/in/kamil-adrian-slodki/)
 
 **Disponibilidad declarada (2026)**:
 
+- **Forward Deployed AI Engineer · Applied AI Engineer · AI Solutions** — remoto en Europa, con disponibilidad para viajar a cliente. Track A.
 - **Founding / staff AI engineer · AI Platform Engineer · Solution Architect AI** — remote · full-time + equity. Track A.
 - **Fractional CTO · B2B consulting · retainers AI/Automation** — retainer mensual · day-rate · proyectos cerrados. Track B.
 
